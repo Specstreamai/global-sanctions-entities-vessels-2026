@@ -41,3 +41,13 @@ SpecStream, the live web data engine.
 OFAC SDN and Consolidated lists as of November 23, 2026 (US Treasury, a US government work), the EU Consolidated Financial Sanctions List of November 27, 2026 and the UK Sanctions List of December 2, 2026 (FCDO, Open Government Licence v3.0). Of the 15,172 non individual listings (11,671 OFAC, 3,501 EU and UK), this file keeps every vessel and aircraft listing and every EU and UK entity listing, then the 4,587 OFAC entities listed most recently. Individuals, remarks text, addresses, emails and phones are left out. This dataset is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
 
 Also on Hugging Face: https://huggingface.co/datasets/SpecStreamAI/global-sanctions-entities-vessels-2026 and Kaggle: https://www.kaggle.com/datasets/specstream/global-sanctions-entities-vessels-2026
+
+## Related data and plans
+
+* Vendor due diligence: [DORA Register of Information template](https://specstream.ai/dora-register-of-information-template), [EU AI Act vendor inventory](https://specstream.ai/eu-ai-act-vendor-inventory) and the [Subprocessor Monitor](https://specstream.ai/subprocessor-monitor)
+* Open samples with DOIs: [SaaS AI subprocessors and trust center graph 2026](https://zenodo.org/records/24809746) and [SaaS tech churn and vendor switching signals 2026](https://zenodo.org/records/24810779)
+* API reference, quickstarts and the MCP server: [specstream.ai/docs](https://specstream.ai/docs)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
